@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#003A70">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>New Students — Hive Help App</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icons/hive-icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="device-stage">
+    <div class="app-device">
+      <!-- App Status Bar -->
+      <div class="status-bar status-bar--light" aria-hidden="true">
+        <span>9:41</span>
+        <span>Hive Help</span>
+        <span class="status-bar__icons">
+          <span>5G</span>
+          <span class="status-bar__pill"></span>
+        </span>
+      </div>
+
+      <!-- App Top Header -->
+      <header class="app-header">
+        <a class="brand-lockup" href="index.html">
+          <svg width="34" height="36" viewBox="0 0 40 44" aria-hidden="true">
+            <polygon points="20,2 38,12 38,32 20,42 2,32 2,12" fill="#FFC20E" stroke="#003A70" stroke-width="2.5"></polygon>
+            <text x="20" y="27" text-anchor="middle" font-size="16" font-weight="800" fill="#003A70">H</text>
+          </svg>
+          <div>
+            <span class="brand-title">Hive Help</span>
+          </div>
+        </a>
+        <a href="index.html" class="back-link" aria-label="Back to Login">‹ Back</a>
+      </header>
+
+      <!-- Scrollable App Screen -->
+      <main id="main-content" class="app-scroll">
+        <section class="card" aria-labelledby="register-heading">
+          <h1 id="register-heading" class="form-heading decorative-underline">New Students</h1>
+          <p class="form-hint" style="margin-bottom: 1rem;">Set up your Humber profile to customize your app feed.</p>
+
+          <form id="register-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="reg-campus">Campus</label>
+              <select
+                class="form-select"
+                id="reg-campus"
+                name="campus"
+                aria-describedby="reg-campus-error"
+                required
+              >
+                <option value="">Select your campus</option>
+                <option value="North">North</option>
+                <option value="Lakeshore">Lakeshore</option>
+                <option value="Orangeville">Orangeville</option>
+                <option value="International Graduate School">International Graduate School</option>
+              </select>
+              <p id="reg-campus-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-program">Program</label>
+              <select
+                class="form-select"
+                id="reg-program"
+                name="program"
+                aria-describedby="reg-program-error"
+                required
+              >
+                <option value="">Select your program</option>
+                <optgroup label="Longo Faculty of Business">
+                  <option value="Bachelor of Commerce – Accounting">Bachelor of Commerce – Accounting</option>
+                  <option value="Bachelor of Commerce – Digital and Corporate Communication">Bachelor of Commerce – Digital and Corporate Communication</option>
+                  <option value="Bachelor of Commerce – E-Commerce">Bachelor of Commerce – E-Commerce</option>
+                  <option value="Bachelor of Commerce – Fashion Management">Bachelor of Commerce – Fashion Management</option>
+                  <option value="Bachelor of Commerce – Finance">Bachelor of Commerce – Finance</option>
+                  <option value="Bachelor of Commerce – Hospitality and Tourism Management">Bachelor of Commerce – Hospitality and Tourism Management</option>
+                  <option value="Bachelor of Commerce – Human Resources Management">Bachelor of Commerce – Human Resources Management</option>
+                  <option value="Bachelor of Commerce – International Business">Bachelor of Commerce – International Business</option>
+                  <option value="Bachelor of Commerce – Management">Bachelor of Commerce – Management</option>
+                  <option value="Bachelor of Commerce – Marketing">Bachelor of Commerce – Marketing</option>
+                  <option value="Bachelor of Commerce – Project Management">Bachelor of Commerce – Project Management</option>
+                  <option value="Bachelor of Commerce – Supply Chain Management">Bachelor of Commerce – Supply Chain Management</option>
+                  <option value="Business Administration (Advanced Diploma)">Business Administration (Advanced Diploma)</option>
+                  <option value="Business Management (Diploma)">Business Management (Diploma)</option>
+                  <option value="Cosmetic Management (Diploma)">Cosmetic Management (Diploma)</option>
+                  <option value="Esthetician / Spa Management (Diploma)">Esthetician / Spa Management (Diploma)</option>
+                  <option value="Fashion Arts and Business (Diploma)">Fashion Arts and Business (Diploma)</option>
+                  <option value="Financial Planning (Graduate Certificate)">Financial Planning (Graduate Certificate)</option>
+                  <option value="Financial Predictive Analytics (Graduate Certificate)">Financial Predictive Analytics (Graduate Certificate)</option>
+                  <option value="Global Business Management (Graduate Certificate)">Global Business Management (Graduate Certificate)</option>
+                  <option value="Human Resources Management (Graduate Certificate)">Human Resources Management (Graduate Certificate)</option>
+                  <option value="Marketing Management (Graduate Certificate)">Marketing Management (Graduate Certificate)</option>
+                  <option value="Medical Esthetics (Graduate Certificate)">Medical Esthetics (Graduate Certificate)</option>
+                  <option value="Project Management – Information Technology (Graduate Certificate)">Project Management – Information Technology (Graduate Certificate)</option>
+                  <option value="Supply Chain Management (Graduate Certificate)">Supply Chain Management (Graduate Certificate)</option>
+                </optgroup>
+                <optgroup label="Hospitality, Culinary &amp; Tourism">
+                  <option value="Advanced Chocolate and Confectionery Artistry (Graduate Certificate)">Advanced Chocolate and Confectionery Artistry (Graduate Certificate)</option>
+                  <option value="Baking and Pastry Arts Management (Diploma)">Baking and Pastry Arts Management (Diploma)</option>
+                  <option value="Culinary Management (Diploma)">Culinary Management (Diploma)</option>
+                  <option value="Culinary Skills (Certificate)">Culinary Skills (Certificate)</option>
+                  <option value="Culinary Techniques – Cook II Apprenticeship">Culinary Techniques – Cook II Apprenticeship</option>
+                  <option value="Hospitality – Event Management">Hospitality – Event Management</option>
+                  <option value="Hospitality – Hotel and Restaurant Operations Management (Diploma)">Hospitality – Hotel and Restaurant Operations Management (Diploma)</option>
+                  <option value="Hospitality and Tourism Operations Management (Graduate Certificate)">Hospitality and Tourism Operations Management (Graduate Certificate)</option>
+                  <option value="Tourism – Travel Services Management (Diploma)">Tourism – Travel Services Management (Diploma)</option>
+                </optgroup>
+                <optgroup label="Applied Sciences, Technology &amp; IT">
+                  <option value="Applied Sciences and Engineering Fundamentals (Certificate)">Applied Sciences and Engineering Fundamentals (Certificate)</option>
+                  <option value="Architectural Technology (Advanced Diploma)">Architectural Technology (Advanced Diploma)</option>
+                  <option value="Bachelor of Engineering – Information Systems Engineering">Bachelor of Engineering – Information Systems Engineering</option>
+                  <option value="Bachelor of Engineering – Mechatronics Engineering">Bachelor of Engineering – Mechatronics Engineering</option>
+                  <option value="Bachelor of Engineering – Sustainable Building Engineering">Bachelor of Engineering – Sustainable Building Engineering</option>
+                  <option value="Civil Engineering Technology (Advanced Diploma)">Civil Engineering Technology (Advanced Diploma)</option>
+                  <option value="Cloud Computing (Graduate Certificate)">Cloud Computing (Graduate Certificate)</option>
+                  <option value="Computer Engineering Technology (Advanced Diploma)">Computer Engineering Technology (Advanced Diploma)</option>
+                  <option value="Computer Programming (Diploma)">Computer Programming (Diploma)</option>
+                  <option value="Computer Programming and Analysis (Advanced Diploma)">Computer Programming and Analysis (Advanced Diploma)</option>
+                  <option value="Cybersecurity and Artificial Intelligence">Cybersecurity and Artificial Intelligence</option>
+                  <option value="Electrical Engineering Technology – Energy Systems (Advanced Diploma)">Electrical Engineering Technology – Energy Systems (Advanced Diploma)</option>
+                  <option value="Electromechanical Engineering Technician (Diploma)">Electromechanical Engineering Technician (Diploma)</option>
+                  <option value="Electromechanical Engineering Technology (Advanced Diploma)">Electromechanical Engineering Technology (Advanced Diploma)</option>
+                  <option value="Enterprise Software Development (Graduate Certificate)">Enterprise Software Development (Graduate Certificate)</option>
+                  <option value="Game Programming (Advanced Diploma)">Game Programming (Advanced Diploma)</option>
+                  <option value="Honours Bachelor of Computer Science – Cybersecurity">Honours Bachelor of Computer Science – Cybersecurity</option>
+                  <option value="Information Technology Solutions (Graduate Certificate)">Information Technology Solutions (Graduate Certificate)</option>
+                  <option value="Landscape Technician (Diploma)">Landscape Technician (Diploma)</option>
+                  <option value="Master of Computer Science – Cybersecurity Operations and Management">Master of Computer Science – Cybersecurity Operations and Management</option>
+                  <option value="Master of Engineering – Advanced Manufacturing Engineering">Master of Engineering – Advanced Manufacturing Engineering</option>
+                  <option value="Mechanical Engineering Technician (Diploma)">Mechanical Engineering Technician (Diploma)</option>
+                  <option value="Mechanical Engineering Technology (Advanced Diploma)">Mechanical Engineering Technology (Advanced Diploma)</option>
+                  <option value="Urban Arboriculture – Tree Care (Certificate)">Urban Arboriculture – Tree Care (Certificate)</option>
+                  <option value="Web Design and Development (Certificate)">Web Design and Development (Certificate)</option>
+                  <option value="Web Development (Graduate Certificate)">Web Development (Graduate Certificate)</option>
+                </optgroup>
+                <optgroup label="Skilled Trades &amp; Apprenticeship">
+                  <option value="Carpentry and Renovation Technician (Diploma)">Carpentry and Renovation Technician (Diploma)</option>
+                  <option value="Carpentry and Renovation Techniques (Certificate)">Carpentry and Renovation Techniques (Certificate)</option>
+                  <option value="Electrical Techniques (Certificate)">Electrical Techniques (Certificate)</option>
+                  <option value="Electrical Techniques – Construction and Maintenance Apprenticeship">Electrical Techniques – Construction and Maintenance Apprenticeship</option>
+                  <option value="Electrical Techniques – Industrial Electrician Apprenticeship">Electrical Techniques – Industrial Electrician Apprenticeship</option>
+                  <option value="Heating, Refrigeration and Air Conditioning Technician (Diploma)">Heating, Refrigeration and Air Conditioning Technician (Diploma)</option>
+                  <option value="Heating, Refrigeration and Air Conditioning Techniques (Certificate)">Heating, Refrigeration and Air Conditioning Techniques (Certificate)</option>
+                  <option value="Heating, Refrigeration and Air Conditioning Technology (Advanced Diploma)">Heating, Refrigeration and Air Conditioning Technology (Advanced Diploma)</option>
+                  <option value="Mechanical Technician – Millwright (Diploma)">Mechanical Technician – Millwright (Diploma)</option>
+                  <option value="Mechanical Techniques – Millwright (Certificate)">Mechanical Techniques – Millwright (Certificate)</option>
+                  <option value="Plumbing Techniques (Certificate)">Plumbing Techniques (Certificate)</option>
+                  <option value="Welding Techniques (Certificate)">Welding Techniques (Certificate)</option>
+                </optgroup>
+                <optgroup label="Health &amp; Life Sciences">
+                  <option value="Bachelor of Health Sciences – Athletic Therapy">Bachelor of Health Sciences – Athletic Therapy</option>
+                  <option value="Bachelor of Health Sciences – Workplace Health and Wellness">Bachelor of Health Sciences – Workplace Health and Wellness</option>
+                  <option value="Bachelor of Science – Biomedical Sciences">Bachelor of Science – Biomedical Sciences</option>
+                  <option value="Bachelor of Science – Nursing">Bachelor of Science – Nursing</option>
+                  <option value="Biotechnology (Diploma)">Biotechnology (Diploma)</option>
+                  <option value="Cardiovascular Technology (Diploma)">Cardiovascular Technology (Diploma)</option>
+                  <option value="Clinical Bioinformatics (Graduate Certificate)">Clinical Bioinformatics (Graduate Certificate)</option>
+                  <option value="Clinical Research (Graduate Certificate)">Clinical Research (Graduate Certificate)</option>
+                  <option value="Diagnostic Cardiac Sonography (Graduate Certificate)">Diagnostic Cardiac Sonography (Graduate Certificate)</option>
+                  <option value="Emergency Telecommunications (Certificate)">Emergency Telecommunications (Certificate)</option>
+                  <option value="Fitness and Health Promotion (Diploma)">Fitness and Health Promotion (Diploma)</option>
+                  <option value="Food and Nutrition Management (Diploma)">Food and Nutrition Management (Diploma)</option>
+                  <option value="Funeral Director Class 1 (Embalming)">Funeral Director Class 1 (Embalming)</option>
+                  <option value="Funeral Director Class 2 (Non-Embalming)">Funeral Director Class 2 (Non-Embalming)</option>
+                  <option value="Health Informatics (Graduate Certificate)">Health Informatics (Graduate Certificate)</option>
+                  <option value="Hearing Instrument Specialist (Diploma)">Hearing Instrument Specialist (Diploma)</option>
+                  <option value="Massage Therapy (Advanced Diploma)">Massage Therapy (Advanced Diploma)</option>
+                  <option value="Medical Diagnostic Sonography (Advanced Diploma)">Medical Diagnostic Sonography (Advanced Diploma)</option>
+                  <option value="Medical Laboratory Assistant / Technician">Medical Laboratory Assistant / Technician</option>
+                  <option value="Nutrition and Healthy Lifestyle Promotion (Certificate)">Nutrition and Healthy Lifestyle Promotion (Certificate)</option>
+                  <option value="Occupational Therapist Assistant &amp; Physiotherapist Assistant (Diploma)">Occupational Therapist Assistant &amp; Physiotherapist Assistant (Diploma)</option>
+                  <option value="Paramedic (Diploma)">Paramedic (Diploma)</option>
+                  <option value="Personal Support Worker (Certificate)">Personal Support Worker (Certificate)</option>
+                  <option value="Pharmacy Technician (Diploma)">Pharmacy Technician (Diploma)</option>
+                  <option value="Practical Nursing (Diploma)">Practical Nursing (Diploma)</option>
+                  <option value="Pre-Service Firefighter Education and Training (Certificate)">Pre-Service Firefighter Education and Training (Certificate)</option>
+                  <option value="Regulatory Affairs / Health Sector Regulatory Compliance (Graduate Certificate)">Regulatory Affairs / Health Sector Regulatory Compliance (Graduate Certificate)</option>
+                  <option value="Traditional Chinese Medicine Practitioner (Advanced Diploma)">Traditional Chinese Medicine Practitioner (Advanced Diploma)</option>
+                </optgroup>
+                <optgroup label="Media, Creative Arts &amp; Design">
+                  <option value="3D Modelling and Visual Effects Production (Certificate)">3D Modelling and Visual Effects Production (Certificate)</option>
+                  <option value="Acting for Stage and Screen (Diploma)">Acting for Stage and Screen (Diploma)</option>
+                  <option value="Advertising &amp; Graphic Design (Diploma)">Advertising &amp; Graphic Design (Diploma)</option>
+                  <option value="Advertising Copywriting (Graduate Certificate)">Advertising Copywriting (Graduate Certificate)</option>
+                  <option value="Animation – 3D (Advanced Diploma)">Animation – 3D (Advanced Diploma)</option>
+                  <option value="Art and Design Foundation (Certificate)">Art and Design Foundation (Certificate)</option>
+                  <option value="Bachelor of Creative and Professional Writing">Bachelor of Creative and Professional Writing</option>
+                  <option value="Bachelor of Film and Media Production">Bachelor of Film and Media Production</option>
+                  <option value="Bachelor of Industrial Design">Bachelor of Industrial Design</option>
+                  <option value="Bachelor of Interior Design">Bachelor of Interior Design</option>
+                  <option value="Bachelor of Music">Bachelor of Music</option>
+                  <option value="Comedy: Writing and Performance (Diploma)">Comedy: Writing and Performance (Diploma)</option>
+                  <option value="Design Foundation (Certificate)">Design Foundation (Certificate)</option>
+                  <option value="Film and Television Production (Advanced Diploma)">Film and Television Production (Advanced Diploma)</option>
+                  <option value="Foundations in Music Performance (Certificate)">Foundations in Music Performance (Certificate)</option>
+                  <option value="Graphic Design (Advanced Diploma)">Graphic Design (Advanced Diploma)</option>
+                  <option value="Interactive Media Management – Creative Technologies (Graduate Certificate)">Interactive Media Management – Creative Technologies (Graduate Certificate)</option>
+                  <option value="Interior Decorating (Diploma)">Interior Decorating (Diploma)</option>
+                  <option value="Journalism (Advanced Diploma)">Journalism (Advanced Diploma)</option>
+                  <option value="Media Communications (Diploma)">Media Communications (Diploma)</option>
+                  <option value="Media Foundation (Certificate)">Media Foundation (Certificate)</option>
+                  <option value="Multimedia Design and Development (Diploma)">Multimedia Design and Development (Diploma)</option>
+                  <option value="Photography (Diploma)">Photography (Diploma)</option>
+                  <option value="Public Relations (Advanced Diploma)">Public Relations (Advanced Diploma)</option>
+                  <option value="User Experience (UX) Design (Graduate Certificate)">User Experience (UX) Design (Graduate Certificate)</option>
+                  <option value="Visual and Digital Arts (Diploma)">Visual and Digital Arts (Diploma)</option>
+                </optgroup>
+                <optgroup label="Social, Justice &amp; Community Services">
+                  <option value="Addictions and Mental Health (Graduate Certificate)">Addictions and Mental Health (Graduate Certificate)</option>
+                  <option value="Bachelor of Behavioural Science">Bachelor of Behavioural Science</option>
+                  <option value="Bachelor of Child and Youth Care">Bachelor of Child and Youth Care</option>
+                  <option value="Bachelor of Community Development">Bachelor of Community Development</option>
+                  <option value="Bachelor of Paralegal Studies">Bachelor of Paralegal Studies</option>
+                  <option value="Child and Youth Care (Advanced Diploma)">Child and Youth Care (Advanced Diploma)</option>
+                  <option value="Community and Justice Services (Diploma)">Community and Justice Services (Diploma)</option>
+                  <option value="Community Integration through Co-operative Education (CICE)">Community Integration through Co-operative Education (CICE)</option>
+                  <option value="Developmental Services Worker (Diploma)">Developmental Services Worker (Diploma)</option>
+                  <option value="Early Childhood Education (Diploma)">Early Childhood Education (Diploma)</option>
+                  <option value="Law Clerk (Diploma)">Law Clerk (Diploma)</option>
+                  <option value="Police Foundations (Diploma)">Police Foundations (Diploma)</option>
+                  <option value="Protection, Security and Investigation (Diploma)">Protection, Security and Investigation (Diploma)</option>
+                  <option value="Resource Consultant – Early Childhood Education (Certificate)">Resource Consultant – Early Childhood Education (Certificate)</option>
+                  <option value="Social Service Worker (Diploma)">Social Service Worker (Diploma)</option>
+                </optgroup>
+                <optgroup label="Liberal Arts &amp; Pathway Foundations">
+                  <option value="English for Academic Purposes (EAP)">English for Academic Purposes (EAP)</option>
+                  <option value="General Arts and Science – Academic Foundations (Certificate)">General Arts and Science – Academic Foundations (Certificate)</option>
+                  <option value="General Arts and Science – Pathways to Diplomas and Degrees">General Arts and Science – Pathways to Diplomas and Degrees</option>
+                </optgroup>
+              </select>
+              <p id="reg-program-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-semester">Semester</label>
+              <select
+                class="form-select"
+                id="reg-semester"
+                name="semester"
+                aria-describedby="reg-semester-error"
+                required
+              >
+                <option value="">Select your semester</option>
+                <option value="Semester 1">Semester 1</option>
+                <option value="Semester 2">Semester 2</option>
+                <option value="Semester 3">Semester 3</option>
+                <option value="Semester 4">Semester 4</option>
+                <option value="Semester 5">Semester 5</option>
+                <option value="Semester 6">Semester 6</option>
+                <option value="Semester 7">Semester 7</option>
+                <option value="Semester 8">Semester 8</option>
+              </select>
+              <p id="reg-semester-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-nnumber">N# (Humber Student ID)</label>
+              <input
+                class="form-input"
+                type="text"
+                id="reg-nnumber"
+                name="nNumber"
+                placeholder="N01234567"
+                maxlength="9"
+                aria-describedby="reg-nnumber-hint reg-nnumber-error"
+                required
+              >
+              <p id="reg-nnumber-hint" class="form-hint">Format: N followed by 8 digits (e.g., N01234567).</p>
+              <p id="reg-nnumber-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Create Account</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
